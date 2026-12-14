@@ -8,8 +8,8 @@
   --color-magenta: #E40078;
   --color-pg7: #005F56;
   --color-parchment: #FDF5E6;
-  --color-vermillion: #CC543A;
-  --color-benzi: #CC543A;
+  --color-vermillion: #C65238;
+  --color-benzi: #C65238;
   --font-sans: var(--font-inter), sans-serif;
   --font-serif: var(--font-playfair), serif;
 }
@@ -49,14 +49,18 @@ html {
   transition: clip-path 1.2s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* Red words: Ake (#CC543A) at 75% over the six reveal colours, pre-mixed to solid, saturation +20% */
+/* Red accents: Ake (#CC543A) at 90% over the six reveal colours, shared by words and button fill */
 .text-vermillion:not(button),
 .text-vermillion\/70,
 a.hover\:text-vermillion:hover,
 .text-benzi,
 .group:hover .group-hover\:text-benzi {
-  background-image: linear-gradient(100deg, #C74425 0%, #BF4123 20%, #D44A2C 40%, #E33F4A 60%, #DC583B 80%, #E78671 100%);
+  background-image: linear-gradient(100deg, #C04F36 0%, #BD4E35 20%, #C65238 40%, #CE4C40 60%, #CC553B 80%, #D1654E 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+button.hover\:bg-vermillion:hover,
+button .bg-vermillion {
+  background-image: linear-gradient(100deg, #C04F36 0%, #BD4E35 20%, #C65238 40%, #CE4C40 60%, #CC553B 80%, #D1654E 100%);
 }

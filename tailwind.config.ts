@@ -16,8 +16,8 @@ const config: Config = {
         magenta: '#E40078',     // WebGL layer 1 - Primary Quinacridone Magenta
         pg7: '#005F56',         // WebGL layer 2 - Phthalo Green
         parchment: '#FDF5E6',   // All typography - Warm parchment
-        vermillion: 'rgba(155, 27, 21, 0.85)', // Classical deep cadmium red
-        benzi: '#962814',       // Benzimidazolone Brown/Rust
+        vermillion: '#C65238', // Ake 緋 #CC543A
+        benzi: '#C65238',   // Ake 緋 #CC543A
       },
       fontFamily: {
         // High-contrast serif for H1/H2 titles
