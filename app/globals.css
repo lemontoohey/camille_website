@@ -8,8 +8,8 @@
   --color-magenta: #E40078;
   --color-pg7: #005F56;
   --color-parchment: #FDF5E6;
-  --color-vermillion: #E34234;
-  --color-benzi: #962814;
+  --color-vermillion: #CC543A;
+  --color-benzi: #CC543A;
   --font-sans: var(--font-inter), sans-serif;
   --font-serif: var(--font-playfair), serif;
 }
@@ -47,4 +47,16 @@ html {
   clip-path: inset(0 100% 0 0);
   will-change: clip-path;
   transition: clip-path 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Red words: Ake (#CC543A) at 75% over the six reveal colours, pre-mixed to solid, saturation +20% */
+.text-vermillion:not(button),
+.text-vermillion\/70,
+a.hover\:text-vermillion:hover,
+.text-benzi,
+.group:hover .group-hover\:text-benzi {
+  background-image: linear-gradient(100deg, #C74425 0%, #BF4123 20%, #D44A2C 40%, #E33F4A 60%, #DC583B 80%, #E78671 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
