@@ -216,7 +216,7 @@ export function HorizontalGallery({ onSelect }: HorizontalGalleryProps) {
                     inset: 0,
                     pointerEvents: 'none',
                     zIndex: 2,
-                    background: 'radial-gradient(ellipse 85% 85% at 50% 50%, transparent 40%, rgba(6,0,12,0.55) 78%, rgba(6,0,12,0.92) 100%)',
+                    background: 'radial-gradient(ellipse 85% 85% at 50% 50%, transparent 62%, rgba(6,0,12,0.18) 85%, rgba(6,0,12,0.45) 100%)',
                   }}
                 />
                 {/* inset shadow — tightens the frame edge */}
@@ -227,7 +227,7 @@ export function HorizontalGallery({ onSelect }: HorizontalGalleryProps) {
                     inset: 0,
                     pointerEvents: 'none',
                     zIndex: 2,
-                    boxShadow: 'inset 0 0 50px 10px rgba(6,0,12,0.7)',
+                    boxShadow: 'inset 0 0 30px 4px rgba(6,0,12,0.35)',
                   }}
                 />
               </motion.div>
